@@ -202,3 +202,7 @@ customer-churn-prediction/
 - How pipelines prevent data leakage.
 - How overfitting looks in practice (an unrestricted tree scored 0.998 on training data but only 0.728 on test data).
 - That a higher-scoring model is not always the most useful one, because the right metric depends on the business goal.
+
+## License
+
+This project's code is available under the MIT License. The dataset belongs to its original authors; see its Kaggle page for terms of use.
