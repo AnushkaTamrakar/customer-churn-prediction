@@ -157,7 +157,8 @@ predict_churn(customer)
 
 ```
 customer-churn-prediction/
-├── Customer_Churn_Prediction.ipynb
+├── notebook/
+│   └── customer-churn-prediction.ipynb
 ├── data/
 │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 ├── images/
@@ -174,7 +175,7 @@ customer-churn-prediction/
 
 ### Option A: Google Colab 
 
-1. Upload `Customer_Churn_Prediction.ipynb` to [Google Colab](https://colab.research.google.com/) (File → Upload notebook).
+1. Upload `notebook/customer-churn-prediction.ipynb` to [Google Colab](https://colab.research.google.com/) (File → Upload notebook).
 2. Put the CSV file in a folder in your Google Drive.
 3. In the notebook, change the `file_path` line so it points to your CSV in Drive. For example: `/content/drive/MyDrive/Churn Project/WA_Fn-UseC_-Telco-Customer-Churn.csv`
 4. Click **Runtime → Run all** and allow Drive access when asked.
@@ -191,7 +192,7 @@ customer-churn-prediction/
    ```
    jupyter notebook
    ```
-5. Open `Customer_Churn_Prediction.ipynb`. Remove the Google Drive mounting cell and change `file_path` to `data/WA_Fn-UseC_-Telco-Customer-Churn.csv`.
+5. Open `notebook/customer-churn-prediction.ipynb`. Remove the Google Drive mounting cell and change `file_path` to `../data/WA_Fn-UseC_-Telco-Customer-Churn.csv`.
 6. Run all cells from top to bottom.
 
 ## 14. What I Learned
